@@ -1,0 +1,125 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Body & background */
+body {
+    height: 100vh;
+    background-color: #fff1e6; /* cream */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Overlay (optional semi-transparent layer) */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 241, 230, 0.9);
+    z-index: 0;
+}
+
+/* Container */
+.container {
+    position: relative;
+    z-index: 1;
+}
+
+/* iPhone frame */
+.iphone {
+    width: 350px;
+    height: 650px;
+    background: #fff;
+    border-radius: 50px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    border: 4px solid #ff4d6d;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Notch */
+.notch {
+    width: 120px;
+    height: 20px;
+    background: #000;
+    border-radius: 10px;
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 20px 20px 20px;
+    text-align: center;
+    height: 100%;
+}
+
+.photo img {
+    width: 2in;          /* 2 inches wide */
+    height: 3in;         /* 3 inches tall */
+    object-fit: cover;   /* keeps image proportions */
+    border-radius: 10px; /* optional slight round corners */
+    border: none;        /* no border */
+    margin-bottom: 20px; /* space below the photo */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2); /* subtle depth */
+}
+
+}
+
+}
+
+}
+
+}
+
+/* Message styling */
+.message h1 {
+    color: #ff4d6d;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.message p {
+    color: #d6336c;
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.flowers {
+    font-size: 1.5rem;
+}
+
+/* Optional: falling hearts */
+.heart {
+    position: absolute;
+    font-size: 1rem;
+    color: #ff4d6d;
+    pointer-events: none;
+    animation: fall linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-10px) rotate(0deg);
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
